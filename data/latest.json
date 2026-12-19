@@ -1,27 +1,48 @@
 {
   "sport": "football",
   "league": "nfl",
-  "date": "20261217",
-  "count": 1,
+  "date": "20261219",
+  "count": 2,
   "games": [
     {
-      "id": "401873124",
-      "name": "San Francisco 49ers at Los Angeles Chargers",
-      "shortName": "SF @ LAC",
-      "date": "2026-12-18T01:15Z",
+      "id": "401873125",
+      "name": "Seattle Seahawks at Philadelphia Eagles",
+      "shortName": "SEA @ PHI",
+      "date": "2026-12-19T22:00Z",
       "state": "pre",
-      "status": "12/17 - 8:15 PM EST",
+      "status": "12/19 - 5:00 PM EST",
       "completed": false,
       "home": {
-        "id": "24",
-        "abbr": "LAC",
-        "name": "Los Angeles Chargers",
+        "id": "21",
+        "abbr": "PHI",
+        "name": "Philadelphia Eagles",
         "score": "0"
       },
       "away": {
-        "id": "25",
-        "abbr": "SF",
-        "name": "San Francisco 49ers",
+        "id": "26",
+        "abbr": "SEA",
+        "name": "Seattle Seahawks",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401873126",
+      "name": "Chicago Bears at Buffalo Bills",
+      "shortName": "CHI @ BUF",
+      "date": "2026-12-20T01:20Z",
+      "state": "pre",
+      "status": "12/19 - 8:20 PM EST",
+      "completed": false,
+      "home": {
+        "id": "2",
+        "abbr": "BUF",
+        "name": "Buffalo Bills",
+        "score": "0"
+      },
+      "away": {
+        "id": "3",
+        "abbr": "CHI",
+        "name": "Chicago Bears",
         "score": "0"
       }
     }
