@@ -1,27 +1,27 @@
 {
   "sport": "football",
   "league": "nfl",
-  "date": "20261221",
+  "date": "20261224",
   "count": 1,
   "games": [
     {
-      "id": "401873139",
-      "name": "New England Patriots at Kansas City Chiefs",
-      "shortName": "NE @ KC",
-      "date": "2026-12-22T01:15Z",
+      "id": "401873140",
+      "name": "Houston Texans at Philadelphia Eagles",
+      "shortName": "HOU @ PHI",
+      "date": "2026-12-25T01:15Z",
       "state": "pre",
-      "status": "12/21 - 8:15 PM EST",
+      "status": "12/24 - 8:15 PM EST",
       "completed": false,
       "home": {
-        "id": "12",
-        "abbr": "KC",
-        "name": "Kansas City Chiefs",
+        "id": "21",
+        "abbr": "PHI",
+        "name": "Philadelphia Eagles",
         "score": "0"
       },
       "away": {
-        "id": "17",
-        "abbr": "NE",
-        "name": "New England Patriots",
+        "id": "34",
+        "abbr": "HOU",
+        "name": "Houston Texans",
         "score": "0"
       }
     }
