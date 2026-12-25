@@ -1,27 +1,69 @@
 {
   "sport": "football",
   "league": "nfl",
-  "date": "20261224",
-  "count": 1,
+  "date": "20261225",
+  "count": 3,
   "games": [
     {
-      "id": "401873140",
-      "name": "Houston Texans at Philadelphia Eagles",
-      "shortName": "HOU @ PHI",
-      "date": "2026-12-25T01:15Z",
-      "state": "pre",
-      "status": "12/24 - 8:15 PM EST",
+      "id": "401873141",
+      "name": "Green Bay Packers at Chicago Bears",
+      "shortName": "GB @ CHI",
+      "date": "2026-12-25T18:00Z",
+      "state": "in",
+      "status": "0:02 - 1st",
       "completed": false,
       "home": {
-        "id": "21",
-        "abbr": "PHI",
-        "name": "Philadelphia Eagles",
+        "id": "3",
+        "abbr": "CHI",
+        "name": "Chicago Bears",
+        "score": "7"
+      },
+      "away": {
+        "id": "9",
+        "abbr": "GB",
+        "name": "Green Bay Packers",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401873142",
+      "name": "Buffalo Bills at Denver Broncos",
+      "shortName": "BUF @ DEN",
+      "date": "2026-12-25T21:30Z",
+      "state": "pre",
+      "status": "12/25 - 4:30 PM EST",
+      "completed": false,
+      "home": {
+        "id": "7",
+        "abbr": "DEN",
+        "name": "Denver Broncos",
         "score": "0"
       },
       "away": {
-        "id": "34",
-        "abbr": "HOU",
-        "name": "Houston Texans",
+        "id": "2",
+        "abbr": "BUF",
+        "name": "Buffalo Bills",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401873143",
+      "name": "Los Angeles Rams at Seattle Seahawks",
+      "shortName": "LAR @ SEA",
+      "date": "2026-12-26T01:15Z",
+      "state": "pre",
+      "status": "12/25 - 8:15 PM EST",
+      "completed": false,
+      "home": {
+        "id": "26",
+        "abbr": "SEA",
+        "name": "Seattle Seahawks",
+        "score": "0"
+      },
+      "away": {
+        "id": "14",
+        "abbr": "LAR",
+        "name": "Los Angeles Rams",
         "score": "0"
       }
     }
