@@ -1,69 +1,48 @@
 {
   "sport": "football",
   "league": "nfl",
-  "date": "20261225",
-  "count": 3,
+  "date": "20261226",
+  "count": 2,
   "games": [
     {
-      "id": "401873141",
-      "name": "Green Bay Packers at Chicago Bears",
-      "shortName": "GB @ CHI",
-      "date": "2026-12-25T18:00Z",
-      "state": "in",
-      "status": "0:02 - 1st",
+      "id": "401873145",
+      "name": "Cincinnati Bengals at Indianapolis Colts",
+      "shortName": "CIN @ IND",
+      "date": "2026-12-26T21:30Z",
+      "state": "pre",
+      "status": "12/26 - 4:30 PM EST",
       "completed": false,
       "home": {
-        "id": "3",
-        "abbr": "CHI",
-        "name": "Chicago Bears",
-        "score": "7"
+        "id": "11",
+        "abbr": "IND",
+        "name": "Indianapolis Colts",
+        "score": "0"
       },
       "away": {
-        "id": "9",
-        "abbr": "GB",
-        "name": "Green Bay Packers",
+        "id": "4",
+        "abbr": "CIN",
+        "name": "Cincinnati Bengals",
         "score": "0"
       }
     },
     {
-      "id": "401873142",
-      "name": "Buffalo Bills at Denver Broncos",
-      "shortName": "BUF @ DEN",
-      "date": "2026-12-25T21:30Z",
+      "id": "401873147",
+      "name": "Washington Commanders at Minnesota Vikings",
+      "shortName": "WSH @ MIN",
+      "date": "2026-12-27T01:00Z",
       "state": "pre",
-      "status": "12/25 - 4:30 PM EST",
+      "status": "12/26 - 8:00 PM EST",
       "completed": false,
       "home": {
-        "id": "7",
-        "abbr": "DEN",
-        "name": "Denver Broncos",
+        "id": "16",
+        "abbr": "MIN",
+        "name": "Minnesota Vikings",
         "score": "0"
       },
       "away": {
-        "id": "2",
-        "abbr": "BUF",
-        "name": "Buffalo Bills",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401873143",
-      "name": "Los Angeles Rams at Seattle Seahawks",
-      "shortName": "LAR @ SEA",
-      "date": "2026-12-26T01:15Z",
-      "state": "pre",
-      "status": "12/25 - 8:15 PM EST",
-      "completed": false,
-      "home": {
-        "id": "26",
-        "abbr": "SEA",
-        "name": "Seattle Seahawks",
-        "score": "0"
-      },
-      "away": {
-        "id": "14",
-        "abbr": "LAR",
-        "name": "Los Angeles Rams",
+        "id": "28",
+        "abbr": "WSH",
+        "name": "Washington Commanders",
         "score": "0"
       }
     }
