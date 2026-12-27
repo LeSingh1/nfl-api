@@ -1,48 +1,195 @@
 {
   "sport": "football",
   "league": "nfl",
-  "date": "20261226",
-  "count": 2,
+  "date": "20261227",
+  "count": 9,
   "games": [
     {
-      "id": "401873145",
-      "name": "Cincinnati Bengals at Indianapolis Colts",
-      "shortName": "CIN @ IND",
-      "date": "2026-12-26T21:30Z",
+      "id": "401873146",
+      "name": "Tampa Bay Buccaneers at Atlanta Falcons",
+      "shortName": "TB @ ATL",
+      "date": "2026-12-27T18:00Z",
       "state": "pre",
-      "status": "12/26 - 4:30 PM EST",
+      "status": "12/27 - 1:00 PM EST",
       "completed": false,
       "home": {
-        "id": "11",
-        "abbr": "IND",
-        "name": "Indianapolis Colts",
+        "id": "1",
+        "abbr": "ATL",
+        "name": "Atlanta Falcons",
         "score": "0"
       },
       "away": {
-        "id": "4",
-        "abbr": "CIN",
-        "name": "Cincinnati Bengals",
+        "id": "27",
+        "abbr": "TB",
+        "name": "Tampa Bay Buccaneers",
         "score": "0"
       }
     },
     {
-      "id": "401873147",
-      "name": "Washington Commanders at Minnesota Vikings",
-      "shortName": "WSH @ MIN",
-      "date": "2026-12-27T01:00Z",
+      "id": "401873150",
+      "name": "Los Angeles Chargers at Miami Dolphins",
+      "shortName": "LAC @ MIA",
+      "date": "2026-12-27T18:00Z",
       "state": "pre",
-      "status": "12/26 - 8:00 PM EST",
+      "status": "12/27 - 1:00 PM EST",
       "completed": false,
       "home": {
-        "id": "16",
-        "abbr": "MIN",
-        "name": "Minnesota Vikings",
+        "id": "15",
+        "abbr": "MIA",
+        "name": "Miami Dolphins",
         "score": "0"
       },
       "away": {
-        "id": "28",
-        "abbr": "WSH",
-        "name": "Washington Commanders",
+        "id": "24",
+        "abbr": "LAC",
+        "name": "Los Angeles Chargers",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401873148",
+      "name": "Arizona Cardinals at New Orleans Saints",
+      "shortName": "ARI @ NO",
+      "date": "2026-12-27T18:00Z",
+      "state": "pre",
+      "status": "12/27 - 1:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "18",
+        "abbr": "NO",
+        "name": "New Orleans Saints",
+        "score": "0"
+      },
+      "away": {
+        "id": "22",
+        "abbr": "ARI",
+        "name": "Arizona Cardinals",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401873151",
+      "name": "New England Patriots at New York Jets",
+      "shortName": "NE @ NYJ",
+      "date": "2026-12-27T18:00Z",
+      "state": "pre",
+      "status": "12/27 - 1:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "20",
+        "abbr": "NYJ",
+        "name": "New York Jets",
+        "score": "0"
+      },
+      "away": {
+        "id": "17",
+        "abbr": "NE",
+        "name": "New England Patriots",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401873144",
+      "name": "Carolina Panthers at Pittsburgh Steelers",
+      "shortName": "CAR @ PIT",
+      "date": "2026-12-27T18:00Z",
+      "state": "pre",
+      "status": "12/27 - 1:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "23",
+        "abbr": "PIT",
+        "name": "Pittsburgh Steelers",
+        "score": "0"
+      },
+      "away": {
+        "id": "29",
+        "abbr": "CAR",
+        "name": "Carolina Panthers",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401873149",
+      "name": "Cleveland Browns at Baltimore Ravens",
+      "shortName": "CLE @ BAL",
+      "date": "2026-12-27T18:00Z",
+      "state": "pre",
+      "status": "12/27 - 1:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "33",
+        "abbr": "BAL",
+        "name": "Baltimore Ravens",
+        "score": "0"
+      },
+      "away": {
+        "id": "5",
+        "abbr": "CLE",
+        "name": "Cleveland Browns",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401873152",
+      "name": "Tennessee Titans at Las Vegas Raiders",
+      "shortName": "TEN @ LV",
+      "date": "2026-12-27T21:05Z",
+      "state": "pre",
+      "status": "12/27 - 4:05 PM EST",
+      "completed": false,
+      "home": {
+        "id": "13",
+        "abbr": "LV",
+        "name": "Las Vegas Raiders",
+        "score": "0"
+      },
+      "away": {
+        "id": "10",
+        "abbr": "TEN",
+        "name": "Tennessee Titans",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401873153",
+      "name": "San Francisco 49ers at Kansas City Chiefs",
+      "shortName": "SF @ KC",
+      "date": "2026-12-27T21:25Z",
+      "state": "pre",
+      "status": "12/27 - 4:25 PM EST",
+      "completed": false,
+      "home": {
+        "id": "12",
+        "abbr": "KC",
+        "name": "Kansas City Chiefs",
+        "score": "0"
+      },
+      "away": {
+        "id": "25",
+        "abbr": "SF",
+        "name": "San Francisco 49ers",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401873154",
+      "name": "Jacksonville Jaguars at Dallas Cowboys",
+      "shortName": "JAX @ DAL",
+      "date": "2026-12-28T01:20Z",
+      "state": "pre",
+      "status": "12/27 - 8:20 PM EST",
+      "completed": false,
+      "home": {
+        "id": "6",
+        "abbr": "DAL",
+        "name": "Dallas Cowboys",
+        "score": "0"
+      },
+      "away": {
+        "id": "30",
+        "abbr": "JAX",
+        "name": "Jacksonville Jaguars",
         "score": "0"
       }
     }
