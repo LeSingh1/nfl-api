@@ -1,27 +1,27 @@
 {
   "sport": "football",
   "league": "nfl",
-  "date": "20261228",
+  "date": "20261231",
   "count": 1,
   "games": [
     {
-      "id": "401873155",
-      "name": "New York Giants at Detroit Lions",
-      "shortName": "NYG @ DET",
-      "date": "2026-12-29T01:15Z",
+      "id": "401873156",
+      "name": "Baltimore Ravens at Cincinnati Bengals",
+      "shortName": "BAL @ CIN",
+      "date": "2027-01-01T01:15Z",
       "state": "pre",
-      "status": "12/28 - 8:15 PM EST",
+      "status": "12/31 - 8:15 PM EST",
       "completed": false,
       "home": {
-        "id": "8",
-        "abbr": "DET",
-        "name": "Detroit Lions",
+        "id": "4",
+        "abbr": "CIN",
+        "name": "Cincinnati Bengals",
         "score": "0"
       },
       "away": {
-        "id": "19",
-        "abbr": "NYG",
-        "name": "New York Giants",
+        "id": "33",
+        "abbr": "BAL",
+        "name": "Baltimore Ravens",
         "score": "0"
       }
     }
